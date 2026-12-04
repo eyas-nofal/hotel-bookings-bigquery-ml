@@ -130,6 +130,6 @@ hotel-bookings-bigquery-ml/
 
 ## 👤 Author
 
-**Eyas Khaled Mohammad Nofal** — Software Engineer | Python & AI Engineering | Flutter Mobile  
+**Eyas Nofal** — Software Engineer | Python & AI Engineering | Flutter Mobile  
 [![GitHub](https://img.shields.io/badge/GitHub-eyas--nofal-181717?style=flat-square&logo=github)](https://github.com/eyas-nofal)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-eyasnofal-0A66C2?style=flat-square&logo=linkedin)](https://linkedin.com/in/eyasnofal)
